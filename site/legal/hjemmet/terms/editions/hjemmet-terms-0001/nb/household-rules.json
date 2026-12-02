@@ -1,0 +1,17 @@
+{
+  "blocks": [
+    {
+      "text": "Vis hensyn til andre i husstanden. Ikke legg inn ulovlig, truende, trakasserende, diskriminerende eller annet krenkende innhold. Ikke del andres private opplysninger uten rett til det. Meld fra til brukerstøtte om upassende innhold eller oppførsel.",
+      "type": "p"
+    },
+    {
+      "text": "Ikke legg inn unødvendige sensitive opplysninger, som passord, betalingsinformasjon, identifikasjonsnumre, medisinske opplysninger eller andre hemmeligheter.",
+      "type": "p"
+    },
+    {
+      "text": "Hjemmet er en hverdagshjelp, ikke en sikkerhetstjeneste. Ikke bruk appen som eneste påminnelse eller oversikt for medisiner, nødsituasjoner eller oppgaver der en forsinkelse kan føre til skade.",
+      "type": "p"
+    }
+  ],
+  "title": "Regler for husstanden"
+}

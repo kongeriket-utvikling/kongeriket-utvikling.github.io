@@ -1,0 +1,63 @@
+{
+  "acceptance_policy": {
+    "compatible_predecessors": [],
+    "required_edition": null,
+    "transition_policy": null
+  },
+  "advertising_consent_included": false,
+  "canonicalization": "hjemmet-legal-json-nfc-lf-utf8-v1",
+  "edition_id": "hjemmet-terms-0001",
+  "effective_date": "2026-12-02",
+  "languages": {
+    "en": {
+      "checkbox": "I accept the Terms of Use and agree to follow the Household Rules.",
+      "household_rules": {
+        "archive_url": "https://kongeriket-utvikling.github.io/legal/hjemmet/terms/editions/hjemmet-terms-0001/en/household-rules.json",
+        "bundle_resource": "manifest.bundle.json#documents.en.rules_text",
+        "review_artifact": "en-household-rules.json",
+        "sha256": "a288105bd995eb023086e5e68b21842de0b4dd20512bdffa75e491044900efe4"
+      },
+      "terms": {
+        "archive_url": "https://kongeriket-utvikling.github.io/legal/hjemmet/terms/editions/hjemmet-terms-0001/en/terms.json",
+        "bundle_resource": "manifest.bundle.json#documents.en.terms_text",
+        "review_artifact": "en-terms.json",
+        "sha256": "646bd4e250b0ec3f93a9db214a85434c92e26924d5e98655c601b35752538a21"
+      },
+      "title": "Hjemmet – Terms of Use"
+    },
+    "nb": {
+      "checkbox": "Jeg godtar bruksvilkårene og forplikter meg til å følge reglene for bruk av Hjemmet.",
+      "household_rules": {
+        "archive_url": "https://kongeriket-utvikling.github.io/legal/hjemmet/terms/editions/hjemmet-terms-0001/nb/household-rules.json",
+        "bundle_resource": "manifest.bundle.json#documents.nb.rules_text",
+        "review_artifact": "nb-household-rules.json",
+        "sha256": "cb8f3ed8079dd05a4d7a8e25e7c770c8e5ca3cbb3161eff6ec9a00881e2a952c"
+      },
+      "terms": {
+        "archive_url": "https://kongeriket-utvikling.github.io/legal/hjemmet/terms/editions/hjemmet-terms-0001/nb/terms.json",
+        "bundle_resource": "manifest.bundle.json#documents.nb.terms_text",
+        "review_artifact": "nb-terms.json",
+        "sha256": "d8436aa3c5944fa10fdf3194eda98224b2caa7f7cc31b6659574d335d5051678"
+      },
+      "title": "Hjemmet – Bruksvilkår"
+    }
+  },
+  "privacy_notice_is_contractual_acceptance": false,
+  "publication_date": "2026-12-02",
+  "receipt_fields": [
+    "account_uuid",
+    "terms_edition",
+    "recorded_at",
+    "document_language"
+  ],
+  "receipt_retention": "account_relationship_until_terminal_auth_deletion",
+  "schema_version": 1,
+  "status": "owner_approved_immutable_edition",
+  "translation_equivalence": {
+    "status": "owner_approved",
+    "review_reference": "review-index-sha256:2d31c7c5172de242d0dfcb819f1f59637761d5c88fefbad48c3786ec0302c2c8"
+  },
+  "operational_text_contract": "strict-utf8-no-bom-lf-exactly-one-final-lf-no-trimming-no-unicode-normalisation-sha256-exact-text-bytes",
+  "historical_original_effective_date": "2026-10-17",
+  "historical_original_publication_date": null
+}

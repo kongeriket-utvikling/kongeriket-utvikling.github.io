@@ -1,0 +1,19 @@
+{
+  "edition": "hjemmet-terms-0001",
+  "schema_version": 1,
+  "synthetic": false,
+  "effective_date": "2026-12-02",
+  "compatible_predecessors": [],
+  "documents": {
+    "nb": {
+      "archive_url": "https://kongeriket-utvikling.github.io/legal/hjemmet/terms/editions/hjemmet-terms-0001/nb/",
+      "terms_sha256": "27d0e0072422c95078169c3a2c2899f47003b8f071fc8f7936859c877265b6c9",
+      "rules_sha256": "c52843a7741829bb3e95e769d44d1b00a69419d4bb74813a5b8824079de5199b"
+    },
+    "en": {
+      "archive_url": "https://kongeriket-utvikling.github.io/legal/hjemmet/terms/editions/hjemmet-terms-0001/en/",
+      "terms_sha256": "37cd25e6a8200f3e1545d347319770d175e3425112306ffed7be460344b86607",
+      "rules_sha256": "e564d69a028b7f85cfddccc28a53632485b8c878f625ed6210748de5c8b2a904"
+    }
+  }
+}

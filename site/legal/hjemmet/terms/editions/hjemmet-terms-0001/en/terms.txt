@@ -1,0 +1,100 @@
+Hjemmet – Terms of Use
+
+1. About Hjemmet
+
+Hjemmet is a digital service for private household organisation, including Today, Planner, calendar, reminders, work/school/kindergarten schedules, recipes, meal planning, Pantry, shopping lists and Storage/Bod. Hjemmet is provided by Fredrik Bryhn, operating under the name Kongeriket Utvikling.
+
+2. Acceptance
+
+You enter the agreement by explicitly accepting the identified edition of Hjemmet – Terms of Use together with its associated Household Rules. The full edition and Rules must be available to review before acceptance. Acceptance applies to that edition, not automatically to later changes. The Privacy Policy provides information about personal data processing and is not part of this acceptance. Accepting the Terms or receiving privacy information is not blanket consent to data processing or advertising; specific consent is obtained separately where required.
+
+3. Accounts and households
+
+Independent registration is intended for users aged 13 and older, subject to higher local age requirements, contractual capacity and necessary parental authorisation. Registration age is not automatically the age for consenting to every processing activity. Child-safe content does not make under-13s an independently targeted audience. Adult and minor account holders are distinct from household profiles without independent accounts.
+
+- You are responsible for protecting your login credentials and for activity through your account while it is under your control.
+- You must not attempt to access a household, account or data that you are not authorised to use.
+- Household administrators may invite and manage members within the features Hjemmet provides.
+- When you join a household, you understand that shared content may be visible and editable by other household members.
+- Shared household content is collaborative household working data and is not necessarily personally owned by the person who first entered it.
+
+4. Acceptable use
+
+You must not use Hjemmet to:
+
+- break the law or violate another person's rights;
+- gain unauthorised access, bypass security measures or interfere with operation of the service;
+- share content you have no right to share;
+- harass, threaten or abuse others through the service;
+- upload or distribute malicious code or deliberately misuse the service's technical interfaces.
+
+Hjemmet is a private household service, not a public publishing platform. If you experience abuse, a privacy issue or content that should be reviewed, use the reporting/support route in the app or contact hjemmetsupport@gmail.com.
+
+5. Safe use – not a safety-critical system
+
+Hjemmet is a general-purpose household organisation tool. It is not designed or certified for medical, emergency, industrial or safety-critical uses where errors, delays or interruptions could cause harm. It is not a professional medical, nutritional, legal, financial or safety advisory service. Independently verify information before relying on it where health, safety, financial consequences or other significant risks are involved.
+
+For medication, emergencies, safety-critical work, critical appointments or other matters where a missed item could have serious consequences, use a suitable independent method as well.
+
+Recipes, ingredient information, quantities, preparation instructions and imported content may be incomplete, inaccurate or unsuitable for your circumstances. Hjemmet does not verify allergens, nutritional values, food expiration dates, cooking temperatures or safe preparation and storage methods. Check ingredients, allergens, food condition and appropriate preparation and storage before consumption.
+
+Pantry and Storage/Bod records may contain incorrect quantities, descriptions or locations. An inventory record does not establish that food is safe to eat or that items, including hazardous materials, are safely stored. Check actual conditions and follow relevant safety instructions.
+
+Reminders, calendars and notifications are organisational aids; timely delivery cannot be guaranteed. Check appointments, working hours and scheduling conflicts. Hjemmet must not be the sole means of managing medication, emergencies or obligations where a missed notification could cause significant harm.
+
+Hjemmet does not independently verify the accuracy, completeness or safety of information imported from external websites or entered by users. Other household members may enter incorrect information or accidentally modify or delete shared content. Verify important information before relying on it.
+
+6. Content you enter
+
+You retain whatever rights you otherwise hold in your content. You grant Hjemmet the limited rights necessary to store, synchronise, display and process that content for you and your household in accordance with the service's functions.
+
+Avoid using Hjemmet to store passwords, payment-card details, identity documents/numbers, unnecessary health information or other particularly sensitive material. You are responsible for considering what is appropriate to share with members of your household.
+
+7. Privacy and advertising
+
+Personal data is processed as described in Hjemmet’s Privacy Policy. Private household content is not used for ad targeting or transmitted to Google AdMob for advertising purposes. Hjemmet does not sell private household content or provide it to advertising partners for advertising purposes. Technical advertising processing may constitute sharing or targeted advertising under regional laws; see the Privacy Policy.
+
+All core functions are available free of charge. The initial public technical release has production advertising SDK processing held and paid purchases disabled. A later, separately approved release may display contextual, non-personalised Google AdMob banner ads to eligible households after the necessary provider and privacy requirements are met. When enabled, advertising uses a maximum G content rating and restrictions on sensitive categories; these safeguards do not guarantee that every ad is suitable in every situation. Where required permission is absent, Hjemmet suppresses new ad requests rather than switching to limited ads. The Privacy Policy explains the applicable processing and choices. Advertising activation does not introduce feature-based tiers or remove core functions from free users.
+
+Server-verified ad-free access may cover the whole household. Approved original invitees may have a permanent founder entitlement linked to their account; coverage applies to the household they belong to without granting other members their own permanent entitlement. Coverage is reassessed when membership changes. Ad-free access provides no extra core features and does not guarantee uninterrupted or perpetual service.
+
+Paid purchases and subscriptions are unavailable at the initial Hjemmet 1.0 launch. These Terms do not establish a paid subscription.
+
+8. Availability, synchronisation and changes
+
+We work to keep Hjemmet available and synchronisation reliable, but the service may be interrupted by maintenance, network failures, provider failures, device issues or software defects. We therefore do not promise uninterrupted or error-free operation.
+
+Features may be improved, replaced or removed where reasonably necessary for operation, security, legal compliance or development. Material changes affecting users' rights or use of the service will be communicated reasonably.
+
+Synchronisation may be delayed, incomplete or unsuccessful. Device, network and third-party failures can affect content and notifications. Hjemmet should therefore not be the sole record or control where significant risks are involved.
+
+The service is not necessarily available in every country. Availability, registration, advertising, consent processing and any later purchases may be geographically restricted where necessary. Distribution may be postponed where necessary legal or technical conditions are not met.
+
+9. Account closure and deletion
+
+You may request account deletion through Hjemmet's available deletion path. The handling of shared household data is described in the Privacy Policy and in the deletion information shown before a request is submitted.
+
+If you are the only administrator while other members remain, deletion may be paused until another eligible user has been made administrator. This prevents a household being left without administration.
+
+We may restrict or terminate access where necessary for security, legal requirements or serious/repeated misuse of the service. A temporary restriction is not the same as deletion of an account.
+
+The practical administrator-succession requirement does not limit statutory deletion rights or deadlines. Contact support if succession cannot be arranged. Completed deletion resets the entire household Planner, including content entered by others. Shared Kitchen and Storage/Bod content remains for other account members; deletion of the last account member deletes the household and associated data. Separate support records, deletion restrictions, logs and backups are explained in the Privacy Policy.
+
+Ordinary sign-out applies to the local device; it is not revocation of all server sessions or account deletion. Local copies of household data may remain. If the app reports incomplete sign-out or cleanup, use the available retry option or contact support before treating the operation as complete. See the Privacy Policy for local-storage and offline-device limitations.
+
+10. Liability and consumer rights
+
+Hjemmet will be provided with reasonable care. To the extent permitted by applicable law, liability does not extend to losses arising from unforeseeable misuse, reliance on unverified user-generated or third-party information, or use for purposes for which the service was not designed. This limitation does not excuse legally actionable negligence. Nothing in these Terms excludes or limits liability where prohibited or restricts mandatory consumer, privacy or other statutory rights. Section 5 explains relevant use limitations; it does not transfer every responsibility to the user.
+
+11. Changes to these Terms
+
+The Terms may change when the service, legal requirements or business model changes. Material changes are clearly notified reasonably in advance where required and presented as an identified edition for renewed explicit acceptance when necessary. Continued use alone does not replace required acceptance. Corrections that do not change rights or obligations may be documented without renewed acceptance; a previous acceptance must not be rewritten as acceptance of text the user did not accept. Mandatory rights, including any right to end the agreement, remain unaffected.
+
+12. Contact and governing law
+
+Questions about Hjemmet or these Terms may be sent to hjemmetsupport@gmail.com. These Terms are governed by Norwegian law, without depriving consumers of mandatory protections that apply under the law of their country of residence.
+
+The choice of law does not override mandatory consumer, privacy or other protections in your jurisdiction or statutory access to competent courts and authorities. Common terms and privacy documentation may be supplemented by regional notices where required. No wording declares approval or complete legal compliance in every country.
+
+- Hjemmet Privacy Policy <https://kongeriket-utvikling.github.io/en/privacy-and-terms/hjemmet/privacy/>
+- Account deletion instructions <https://kongeriket-utvikling.github.io/en/privacy-and-terms/hjemmet/account-deletion/>

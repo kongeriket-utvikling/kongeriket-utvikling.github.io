@@ -1,0 +1,206 @@
+{
+  "blocks": [
+    {
+      "text": "1. Om Hjemmet",
+      "type": "h2"
+    },
+    {
+      "text": "Hjemmet er en digital tjeneste for privat organisering av en husstand, med blant annet I dag, Planner, kalender, påminnelser, arbeids-/skole-/barnehageplaner, oppskrifter, matplan, Pantry, handlelister og Bod/Storage. Hjemmet leveres av Fredrik Bryhn, under navnet Kongeriket Utvikling.",
+      "type": "p"
+    },
+    {
+      "text": "2. Godkjenning av vilkårene",
+      "type": "h2"
+    },
+    {
+      "text": "Du inngår avtalen ved uttrykkelig å godta den identifiserte utgaven av Hjemmet – Bruksvilkår, sammen med de tilhørende reglene for bruk av Hjemmet. Den fullstendige utgaven og reglene skal være tilgjengelige for gjennomlesing før du godtar. Godkjenningen gjelder denne utgaven, ikke automatisk senere endringer. Personvernerklæringen er informasjon om behandling av personopplysninger, ikke en del av denne godkjenningen. Godkjenning av bruksvilkårene eller mottak av personverninformasjon er ikke et generelt samtykke til databehandling eller annonsering; særskilt samtykke innhentes separat der det kreves.",
+      "type": "p"
+    },
+    {
+      "text": "3. Konto og husstand",
+      "type": "h2"
+    },
+    {
+      "text": "Selvstendig registrering er beregnet på brukere fra 13 år, underlagt høyere lokale alderskrav, rettslig evne til å inngå avtale og nødvendig tillatelse fra foresatte. Registreringsalderen er ikke automatisk alderen for å samtykke til all behandling. Barnevennlig innhold gjør ikke barn under 13 til en selvstendig målgruppe. Voksne og mindreårige kontoinnehavere må skilles fra husstandsprofiler uten egen konto.",
+      "type": "p"
+    },
+    {
+      "items": [
+        "Du er ansvarlig for å beskytte innloggingsopplysningene dine og for aktivitet som skjer gjennom kontoen din når du har kontroll over den.",
+        "Du skal ikke forsøke å få tilgang til en husstand, konto eller data du ikke har rett til å bruke.",
+        "Husstandsadministratorer kan invitere og administrere medlemmer innenfor funksjonene Hjemmet tilbyr.",
+        "Når du blir medlem av en husstand, forstår du at delt innhold kan være synlig og redigerbart for andre medlemmer.",
+        "Delt husstandsinnhold er arbeidsdata for husstanden og er ikke nødvendigvis personlig «eid» av den som først skrev det inn."
+      ],
+      "type": "list"
+    },
+    {
+      "text": "4. Akseptabel bruk",
+      "type": "h2"
+    },
+    {
+      "text": "Du skal ikke bruke Hjemmet til å:",
+      "type": "p"
+    },
+    {
+      "items": [
+        "bryte loven eller andres rettigheter;",
+        "skaffe deg uautorisert tilgang, omgå sikkerhetstiltak eller forstyrre tjenestens drift;",
+        "dele innhold du ikke har rett til å dele;",
+        "trakassere, true eller misbruke andre gjennom tjenesten;",
+        "laste opp eller distribuere skadelig kode eller bevisst misbruke tjenestens tekniske grensesnitt."
+      ],
+      "type": "list"
+    },
+    {
+      "text": "Hjemmet er en privat husstandstjeneste, ikke en offentlig publiseringsplattform. Dersom du opplever misbruk, personvernproblemer eller innhold som bør vurderes, kan du bruke rapporterings-/supportveien i appen eller kontakte hjemmetsupport@gmail.com.",
+      "type": "p"
+    },
+    {
+      "text": "5. Sikker bruk – ikke et sikkerhetskritisk system",
+      "type": "h2"
+    },
+    {
+      "text": "Hjemmet er et generelt verktøy for husstandsorganisering. Det er ikke utviklet eller sertifisert for medisinsk bruk, nødsituasjoner, industrielle eller sikkerhetskritiske formål der feil, forsinkelser eller avbrudd kan medføre skade. Det er heller ikke en profesjonell medisinsk, ernæringsfaglig, juridisk, økonomisk eller sikkerhetsfaglig rådgivningstjeneste. Kontroller opplysninger uavhengig før du bruker dem i situasjoner med helse-, sikkerhets-, økonomisk eller annen vesentlig risiko.",
+      "type": "p"
+    },
+    {
+      "text": "For medisiner, nødsituasjoner, sikkerhetskritisk arbeid, kritiske avtaler eller andre forhold der en glipp kan få alvorlige følger, skal du bruke en egnet og uavhengig metode i tillegg.",
+      "type": "p"
+    },
+    {
+      "text": "Oppskrifter, ingrediensopplysninger, mengder, tilberedningsråd og importert innhold kan være ufullstendige, feil eller uegnede for dine forhold. Hjemmet kontrollerer ikke allergener, næringsverdier, holdbarhetsdatoer, steketemperaturer eller sikker tilberedning og oppbevaring. Kontroller ingredienser, allergener, matens tilstand og forsvarlig tilberedning og oppbevaring før maten spises.",
+      "type": "p"
+    },
+    {
+      "text": "Pantry- og Bod-/Storage-oppføringer kan ha feil mengder, beskrivelser eller plasseringer. En inventaroppføring viser ikke om mat er trygg å spise eller om varer, inkludert farlige stoffer, er forsvarlig lagret. Kontroller faktiske forhold og følg relevante sikkerhetsanvisninger.",
+      "type": "p"
+    },
+    {
+      "text": "Påminnelser, kalender og varsler er organiseringshjelp; rettidig levering kan ikke garanteres. Kontroller avtaler, arbeidstider og mulige plankonflikter. Hjemmet skal ikke være eneste metode for medisiner, nødsituasjoner eller andre oppgaver der manglende varsel kan medføre vesentlig skade.",
+      "type": "p"
+    },
+    {
+      "text": "Hjemmet kontrollerer ikke uavhengig riktighet, fullstendighet eller sikkerhet i opplysninger importert fra eksterne nettsider eller lagt inn av brukere. Andre husstandsmedlemmer kan skrive feil eller endre og slette delt innhold ved et uhell. Kontroller viktige opplysninger før du baserer deg på dem.",
+      "type": "p"
+    },
+    {
+      "text": "6. Opplysninger du legger inn",
+      "type": "h2"
+    },
+    {
+      "text": "Du beholder de rettighetene du ellers har til innholdet ditt. Du gir Hjemmet de begrensede rettighetene som er nødvendige for å lagre, synkronisere, vise og behandle innholdet for deg og husstanden i samsvar med tjenestens funksjoner.",
+      "type": "p"
+    },
+    {
+      "text": "Unngå å bruke Hjemmet som lagringssted for passord, betalingskortopplysninger, identitetsdokumenter/-numre, unødvendige helseopplysninger eller annet særlig sensitivt materiale. Du er ansvarlig for å vurdere hva som er passende å dele med medlemmene i husstanden.",
+      "type": "p"
+    },
+    {
+      "text": "7. Personvern og reklame",
+      "type": "h2"
+    },
+    {
+      "text": "Personopplysninger behandles som beskrevet i Hjemmets personvernerklæring. Privat husstandsinnhold brukes ikke til annonsemålretting eller overføres til Google AdMob for annonseformål. Hjemmet selger ikke privat husstandsinnhold eller gir det til annonsepartnere for annonseformål. Teknisk annonsebehandling kan regnes som deling eller målrettet annonsering etter regionale regler; se personvernerklæringen.",
+      "type": "p"
+    },
+    {
+      "text": "Alle kjernefunksjoner er tilgjengelige gratis. Ved den første offentlige tekniske lanseringen er SDK-behandling for produksjonsannonser holdt tilbake og betalte kjøp deaktivert. En senere, særskilt godkjent lansering kan vise kontekstuelle, ikke-personaliserte Google AdMob-bannerannonser til kvalifiserte husstander etter at nødvendige leverandør- og personvernkrav er oppfylt. Når annonser er aktivert, brukes høyeste tillatte innholdsvurdering G og begrensninger for sensitive kategorier; tiltakene garanterer ikke at enhver annonse passer i enhver situasjon. Der nødvendig tillatelse mangler, undertrykker Hjemmet nye annonseforespørsler fremfor å bytte til begrensede annonser. Personvernerklæringen forklarer aktuell behandling og aktuelle valg. Aktivering av annonser innfører ikke funksjonsbaserte nivåer og fjerner ikke kjernefunksjoner fra gratisbrukere.",
+      "type": "p"
+    },
+    {
+      "text": "Serververifisert annonsefritak kan dekke hele husstanden. Godkjente opprinnelig inviterte brukere kan ha en varig grunnleggerrettighet knyttet til sin konto; dekningen gjelder husstanden de er medlem av, uten å gi andre medlemmer en egen varig rettighet. Dekningen vurderes på nytt når medlemskapet endres. Annonsefritak gir ingen ekstra kjernefunksjoner og er ingen garanti for uavbrutt eller evig drift.",
+      "type": "p"
+    },
+    {
+      "text": "Betalte kjøp og abonnementer er ikke tilgjengelige ved første lansering av Hjemmet 1.0. Disse vilkårene etablerer ikke noe betalt abonnement.",
+      "type": "p"
+    },
+    {
+      "text": "8. Tilgjengelighet, synkronisering og endringer",
+      "type": "h2"
+    },
+    {
+      "text": "Vi arbeider for at Hjemmet skal være tilgjengelig og at synkronisering skal fungere pålitelig, men tjenesten kan avbrytes av vedlikehold, nettverksfeil, leverandørfeil, enhetsproblemer eller programvarefeil. Vi lover derfor ikke uavbrutt eller feilfri drift.",
+      "type": "p"
+    },
+    {
+      "text": "Funksjoner kan forbedres, erstattes eller fjernes når det er saklig nødvendig for drift, sikkerhet, lovkrav eller videreutvikling. Vesentlige endringer som påvirker brukernes rettigheter eller bruk av tjenesten skal kommuniseres på en rimelig måte.",
+      "type": "p"
+    },
+    {
+      "text": "Synkronisering kan være forsinket, ufullstendig eller mislykkes. Enhets-, nettverks- og tredjepartsfeil kan påvirke innhold og varsler. Dette gjør ikke Hjemmet egnet som eneste dokumentasjon eller kontroll ved vesentlig risiko.",
+      "type": "p"
+    },
+    {
+      "text": "Tjenesten er ikke nødvendigvis tilgjengelig i alle land. Tilgang, registrering, annonsering, samtykkebehandling og eventuelle senere kjøp kan begrenses geografisk der dette er nødvendig. Distribusjon kan utsettes dersom nødvendige rettslige eller tekniske forutsetninger mangler.",
+      "type": "p"
+    },
+    {
+      "text": "9. Kontoavslutning og sletting",
+      "type": "h2"
+    },
+    {
+      "text": "Du kan be om sletting av kontoen gjennom Hjemmets tilgjengelige slettingsvei. Hvordan delt husstandsdata håndteres ved sletting er beskrevet i personvernerklæringen og i slettingsinformasjonen som vises før forespørselen sendes.",
+      "type": "p"
+    },
+    {
+      "text": "Hvis du er eneste administrator og andre medlemmer blir igjen, kan sletting stanses til en annen kvalifisert bruker er gjort til administrator. Dette er nødvendig for å unngå å etterlate en husstand uten administrasjon.",
+      "type": "p"
+    },
+    {
+      "text": "Vi kan begrense eller avslutte tilgang når det er nødvendig for sikkerhet, lovkrav eller alvorlig/bruddpreget misbruk av tjenesten. En midlertidig begrensning er ikke det samme som sletting av en konto.",
+      "type": "p"
+    },
+    {
+      "text": "Dette praktiske kravet om administratorskifte begrenser ikke lovfestede sletterettigheter eller frister. Kontakt support hvis skiftet ikke lar seg gjennomføre. Når sletting gjennomføres, nullstilles hele husstandens Planner, også innhold lagt inn av andre. Delt Kjøkken- og Bod-/Storage-innhold beholdes for gjenværende kontomedlemmer; når siste kontomedlem slettes, slettes husstanden med tilhørende data. Separate supportopplysninger, slettingssperrer, logger og sikkerhetskopier omtales i personvernerklæringen.",
+      "type": "p"
+    },
+    {
+      "text": "Vanlig utlogging gjelder den lokale enheten; det er ikke en tilbakekalling av alle sesjoner på serveren eller kontosletting. Lokale kopier av husstandsdata kan bli liggende. Hvis appen varsler om ufullstendig utlogging eller opprydding, prøv igjen via tilgjengelig valg eller kontakt support før du regner handlingen som fullført. Se personvernerklæringen for begrensninger ved lokal lagring og frakoblede enheter.",
+      "type": "p"
+    },
+    {
+      "text": "10. Ansvar",
+      "type": "h2"
+    },
+    {
+      "text": "Hjemmet skal leveres med rimelig aktsomhet. Så langt gjeldende lov tillater, omfatter ansvaret ikke tap som skyldes uforutseelig misbruk, at brukeren baserer seg på ubekreftet bruker- eller tredjepartsinnhold, eller bruk til formål tjenesten ikke er utviklet for. Denne avgrensningen fritar ikke for ansvar for uaktsomhet der loven gir ansvar. Ingenting i vilkårene utelukker eller begrenser ansvar der dette er ulovlig, eller innskrenker ufravikelige forbruker-, personvern- eller andre lovfestede rettigheter. Punkt 5 forklarer relevante bruksbegrensninger; det overfører ikke ethvert ansvar til brukeren.",
+      "type": "p"
+    },
+    {
+      "text": "11. Endringer i vilkårene",
+      "type": "h2"
+    },
+    {
+      "text": "Vilkårene kan endres når tjenesten, lovkrav eller forretningsmodellen endres. Vesentlige endringer varsles tydelig og i rimelig tid før de får virkning der det kreves, og legges frem som en identifisert utgave for fornyet uttrykkelig godkjenning når dette er nødvendig. Fortsatt bruk alene erstatter ikke den påkrevde godkjenningen. Rene rettelser som ikke endrer rettigheter eller plikter, kan dokumenteres uten fornyet godkjenning; en tidligere godkjenning skal ikke omskrives til å gjelde en tekst brukeren ikke har godtatt. Ufravikelige rettigheter, inkludert eventuell rett til å avslutte avtalen, gjelder fortsatt.",
+      "type": "p"
+    },
+    {
+      "text": "12. Kontakt og lovvalg",
+      "type": "h2"
+    },
+    {
+      "text": "Spørsmål om Hjemmet eller disse vilkårene kan sendes til hjemmetsupport@gmail.com. Vilkårene skal tolkes i samsvar med norsk rett, uten at dette fratar en forbruker ufravikelige rettigheter etter loven i landet der vedkommende bor når slike regler gjelder.",
+      "type": "p"
+    },
+    {
+      "text": "Lovvalget overstyrer ikke ufravikelig forbruker-, personvern- eller annen beskyttelse i din jurisdiksjon eller lovfestet adgang til kompetent domstol og myndighet. Felles vilkår og personvernerklæring kan suppleres med regionale opplysninger der det kreves. Ingen formulering er en erklæring om godkjenning eller fullstendig lovetterlevelse i alle land.",
+      "type": "p"
+    },
+    {
+      "links": [
+        {
+          "href": "https://kongeriket-utvikling.github.io/personvern-og-vilkar/hjemmet/personvern/",
+          "label": "Hjemmets personvernerklæring"
+        },
+        {
+          "href": "https://kongeriket-utvikling.github.io/personvern-og-vilkar/hjemmet/kontosletting/",
+          "label": "Informasjon om kontosletting"
+        }
+      ],
+      "type": "links"
+    }
+  ],
+  "title": "Hjemmet – Bruksvilkår"
+}
